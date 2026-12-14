@@ -7,9 +7,12 @@ export const runtime = "nodejs";
 export async function POST(request) {
   try {
     const lead = await request.json();
+    const consult = lead.kind === "consultation";
+    const subject = consult ? "New consultation request from the website" : client.leadSubject;
     const summary =
-      `${client.leadSubject}\n\n` +
-      (client.spaces && lead.space ? `Space:    ${lead.space}\n` : "") +
+      `${subject}\n\n` +
+      (consult && lead.page ? `Page:     ${lead.page}\n` : "") +
+      ((client.spaces || consult) && lead.space ? `Space:    ${lead.space}\n` : "") +
       `Name:     ${lead.name || "-"}\n` +
       `Email:    ${lead.email || "-"}\n` +
       `Phone:    ${lead.phone || "-"}\n` +
@@ -29,7 +32,7 @@ export async function POST(request) {
         body: JSON.stringify({
           from: process.env.LEAD_FROM_EMAIL || "leads@yourdomain.com",
           to: process.env.LEAD_TO_EMAIL,
-          subject: client.id === "thryve" ? `New wardrobe quote request — ${lead.name || "lead"}` : `${client.leadSubject}: ${lead.name || "lead"}`,
+          subject: client.id === "thryve" ? `New wardrobe quote request: ${lead.name || "lead"}` : `${subject}: ${lead.name || "lead"}`,
           text: summary,
         }),
       });

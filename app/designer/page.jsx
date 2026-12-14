@@ -677,7 +677,7 @@ export default function Page() {
               onClick={() => setStage("quote")}
               style={{ marginTop: 18, maxWidth: 420, marginLeft: "auto", marginRight: "auto", display: "block" }}
             >
-              Happy with your design? Next step: your details →
+              {client.nextLabel || "Happy with your design? Next step: your details →"}
             </button>
           </>
         )}
