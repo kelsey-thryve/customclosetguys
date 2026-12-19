@@ -62,6 +62,10 @@ def convert(html, page):
     # The designer URL comes from the WordPress settings (inline script), not the static config file.
     main = re.sub(r'\s*<script src="assets/js/config.js"></script>', "", main)
 
+    # The static pages use clean links (/design, /#work); map them back to page files first.
+    clean = {"/design": "design.html", "/contact": "contact.html", "/accessories": "accessories.html", "/": "index.html"}
+    main = re.sub(r'href="(/design|/contact|/accessories|/)(?=[?#"])', lambda m: 'href="%s' % clean[m.group(1)], main)
+
     # Links between pages (with optional ?query and #anchor).
     def link(m):
         f, query, anchor = m.group(1), m.group(2) or "", m.group(3) or ""
