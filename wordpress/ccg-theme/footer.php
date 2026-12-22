@@ -1,7 +1,7 @@
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <a class="logo" href="<?php echo ccg_url(); ?>" aria-label="Custom Closet Guys home"><b>C<i>U</i>STOM CLOSE<i>T</i></b><small>GUYS</small></a>
+    <a class="logo logo-footer" href="<?php echo ccg_url(); ?>"><img src="<?php echo ccg_asset( 'img/logo-light.svg' ); ?>" alt="Custom Closet Guys home" width="1400" height="234" loading="lazy"></a>
     <nav aria-label="Footer">
       <a href="<?php echo ccg_url( 'design' ); ?>">Design yours</a><a href="<?php echo ccg_url(); ?>#services">What we build</a><a href="<?php echo ccg_url(); ?>#process">The Process</a>
       <a href="<?php echo ccg_url(); ?>#work">Our work</a><a href="<?php echo ccg_url( 'accessories' ); ?>">Accessories</a><a href="<?php echo ccg_url( 'contact' ); ?>">Contact</a>

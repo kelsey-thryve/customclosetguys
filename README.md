@@ -19,8 +19,8 @@ The new customclosetguys.com with the closet designer built in, from the approve
 
 | File (in `public/`) | Page |
 | --- | --- |
-| `index.html` | Home: hero, design studio preview, what we build (`#services`), getting started (`#process`), our work with "See more projects" (`#work`), reviews, consultation form |
-| `design.html` | Design yours: the closet designer, standard build depths, garage, L-shaped room fallback |
+| `index.html` | Home: hero, design studio showroom with map (`#studio`), what we build (`#services`), the 5-step process (`#process`), gallery with "See more projects" and filters by space (`#work`), reviews, consultation form |
+| `design.html` | Design yours: the closet designer, build depths (customizable), garage, L-shaped or tricky room fallback |
 | `accessories.html` | Amazon accessory picks, grouped by category (carried over from the current site) |
 | `contact.html` | Consultation form and contact details |
 

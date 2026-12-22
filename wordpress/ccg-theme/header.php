@@ -12,7 +12,7 @@
 <?php endif; ?>
 <header class="site-header">
   <div class="wrap" style="position:relative">
-    <a class="logo" href="<?php echo ccg_url(); ?>" aria-label="Custom Closet Guys home"><b>C<i>U</i>STOM CLOSE<i>T</i></b><small>GUYS</small></a>
+    <a class="logo" href="<?php echo ccg_url(); ?>"><img src="<?php echo ccg_asset( 'img/logo.svg' ); ?>" alt="Custom Closet Guys home" width="1400" height="234"></a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
       <a href="<?php echo ccg_url( 'design' ); ?>"<?php echo ccg_current( 'design' ); ?>>Design yours</a>
