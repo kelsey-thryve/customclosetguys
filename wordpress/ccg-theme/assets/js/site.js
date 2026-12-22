@@ -79,13 +79,25 @@
     });
   }
 
-  // Forms: show a confirmation. Wire to WordPress / email on the live build.
+  // Consultation forms: send the request to Richard (same lead route as the designer), then confirm.
   document.querySelectorAll('form[data-demo]').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      var f = form.elements;
       var done = form.parentElement.querySelector('.form-done');
-      if (done) { done.classList.add('show'); done.focus && done.focus(); }
-      form.reset();
+      var show = function () { if (done) { done.classList.add('show'); done.focus && done.focus(); } form.reset(); };
+      if (f.website && f.website.value) { show(); return; } // spam trap filled in: drop it quietly
+      var btn = form.querySelector('button[type=submit]');
+      if (btn) btn.disabled = true;
+      fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          kind: 'consultation',
+          name: f.name ? f.name.value : '', phone: f.phone ? f.phone.value : '', email: f.email ? f.email.value : '',
+          space: f.space ? f.space.value : '', notes: f.message ? f.message.value : '', page: location.pathname,
+        }),
+      }).catch(function () {}).then(function () { if (btn) btn.disabled = false; show(); });
     });
   });
 

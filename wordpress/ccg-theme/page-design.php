@@ -6,8 +6,8 @@ get_header(); ?>
 <section class="page-head mist" style="background:var(--mist)">
   <div class="wrap">
     <p class="eyebrow">The design studio</p>
-    <h1>See it in your room before anything is built.</h1>
-    <p class="lede">Upload a photo, tick the features you need and get a realistic render of the finished space. Ask for changes in plain words, then send it to us for a quote. It handles most closets and garages. If your room is an unusual shape, we will design it with you at a free in-home meeting instead.</p>
+    <h1>See it in your room before anything is built</h1>
+    <p class="lede">Upload a photo, tick the features you need and get a realistic render of the finished space. Ask for changes in plain words, then book a free design consultation with us. It handles most closets and garages. If your room is an unusual shape, we will design it with you at a free in-home meeting instead.</p>
   </div>
 </section>
 
@@ -75,17 +75,18 @@ get_header(); ?>
 <section class="section mist" id="sizes">
   <div class="wrap two-col">
     <div>
-      <p class="eyebrow">Built to standard depths</p>
-      <h2 style="margin-top:14px">Designed to sizes we actually build.</h2>
-      <p class="lede" style="margin-top:16px">The designer works to our standard build depths, so what you see is close to what we install. Final sizes are confirmed when we measure up.</p>
+      <p class="eyebrow">Built to fit your space</p>
+      <h2 style="margin-top:14px">Variable depths to maximize space and function</h2>
+      <p class="lede" style="margin-top:16px">The designer starts from our standard build depths, so what you see is close to what we install. Every depth can be customized to fit your room and the things you store, and final sizes are confirmed when we measure up.</p>
     </div>
     <div style="overflow-x:auto">
       <table class="spec-table">
-        <thead><tr><th>Component</th><th>Depth</th></tr></thead>
+        <thead><tr><th>Component</th><th>Standard depth</th></tr></thead>
         <tbody>
           <tr><td>Hanging sections</td><td>16 in</td></tr>
           <tr><td>Dressers and drawer banks</td><td>22 in</td></tr>
           <tr><td>Shelving</td><td>12 or 16 in</td></tr>
+          <tr><td>Custom depths</td><td>To fit your space</td></tr>
         </tbody>
       </table>
     </div>
@@ -94,25 +95,30 @@ get_header(); ?>
 
 <section class="section" id="garage">
   <div class="wrap two-col">
-    <div class="ph" style="aspect-ratio:4/3">[Garage project photo from Richard]</div>
+    <img src="<?php echo ccg_asset( 'img/garage-real.jpg' ); ?>" alt="Finished garage with full-height cabinets, gun safe and epoxy floor" style="aspect-ratio:4/3;width:100%;object-fit:cover" loading="lazy">
     <div>
       <p class="eyebrow">Garage spaces</p>
-      <h2 style="margin-top:14px">A garage you actually want to use.</h2>
+      <h2 style="margin-top:14px">A garage that welcomes you home</h2>
       <p class="lede" style="margin-top:16px">Choose Garage in the designer and pick from the options we install:</p>
       <ul class="ticks">
-        <li>Slatwall in six colors, with hooks and baskets for tools and gear</li>
-        <li>Base and wall cabinets in a range of colors <span class="todo">[confirm cabinet color count]</span></li>
-        <li>Epoxy floors in your choice of color</li>
+        <li>ProSlat slatwall in eight colors, with hooks and baskets for tools and gear</li>
+        <li>Base and wall cabinets in eight finished colors, from Polar White to Nautical Blue and Sage</li>
+        <li>Epoxy floors in a range of colors (each batch is hand mixed, so shades vary slightly)</li>
         <li>Space planned for a second fridge, a gun safe or even a poker table</li>
       </ul>
     </div>
   </div>
 </section>
 
-<section class="section tight mist">
-  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
-    <div style="max-width:60ch"><h2 style="font-size:34px">L-shaped or tricky room?</h2><p style="margin-top:10px">Some spaces need a tape measure and a conversation. Book a free in-home design meeting and we will plan it with you.</p></div>
-    <a class="btn gold" href="<?php echo ccg_url( 'contact' ); ?>">Book an in-home consultation</a>
+<section class="section mist" id="tricky-rooms">
+  <div class="wrap two-col">
+    <img src="<?php echo ccg_asset( 'img/work/walkin-sloped-ceiling.jpg' ); ?>" alt="Closet built under a sloped ceiling with shoe shelves, a drawer bank and hanging" loading="lazy" class="tall">
+    <div>
+      <p class="eyebrow">Unusual spaces</p>
+      <h2 style="margin-top:14px">L-shaped or tricky room?</h2>
+      <p class="lede" style="margin-top:16px">Sloped ceilings, corners and odd angles need a tape measure and a conversation. Book a free in-home design meeting and we will plan it with you.</p>
+      <p style="margin-top:24px"><a class="btn gold" href="<?php echo ccg_url( 'contact' ); ?>">Book an in-home consultation</a></p>
+    </div>
   </div>
 </section>
 <?php get_footer();

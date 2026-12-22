@@ -6,7 +6,7 @@ get_header(); ?>
 <section class="page-head">
   <div class="wrap">
     <p class="eyebrow">Accessories</p>
-    <h1>Finish your closet.</h1>
+    <h1>Finish your closet</h1>
     <p class="lede">The hangers, stands and organizers we like to see in a finished closet. Each one links to Amazon, where you can order it straight to your door.</p>
   </div>
 </section>
